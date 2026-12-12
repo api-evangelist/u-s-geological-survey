@@ -130,12 +130,14 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [U S Geological Survey Agentic Access](https://apis.io/agentic-access/u-s-geological-survey/u-s-geological-survey-agentic-access/)
+- [U.S. Geological Survey Agentic Access](https://apis.io/agentic-access/u-s-geological-survey/u-s-geological-survey-agentic-access/)
 
-#### JSON Schema (18)
+#### JSON Schema (20)
 
 The data models the API reads and writes.
 
+- [CollectionsList](https://apis.io/schemas/u-s-geological-survey/u-s-geological-survey-collections-list/)
+- [LandingPage](https://apis.io/schemas/u-s-geological-survey/u-s-geological-survey-landing-page/)
 - [CountResponse](https://apis.io/schemas/u-s-geological-survey/usgs-earthquake-api-count-response/)
 - [EarthquakeFeature](https://apis.io/schemas/u-s-geological-survey/usgs-earthquake-api-earthquake-feature/)
 - [EarthquakeFeatureCollection](https://apis.io/schemas/u-s-geological-survey/usgs-earthquake-api-earthquake-feature-collection/)
@@ -178,10 +180,11 @@ Data models expressed in JSON Structure.
 - [Usgs Water Data Api Time Series Feature Structure](https://apis.io/json-structure/u-s-geological-survey/usgs-water-data-api-time-series-feature-structure/)
 - [Usgs Water Data Api Time Series Properties Structure](https://apis.io/json-structure/u-s-geological-survey/usgs-water-data-api-time-series-properties-structure/)
 
-#### JSON-LD (2)
+#### JSON-LD (3)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [U S Geological Survey Context](https://apis.io/jsonld/u-s-geological-survey/u-s-geological-survey-context/)
 - [Usgs Earthquake Api Context](https://apis.io/jsonld/u-s-geological-survey/usgs-earthquake-api-context/)
 - [Usgs Water Data Api Context](https://apis.io/jsonld/u-s-geological-survey/usgs-water-data-api-context/)
 
@@ -225,11 +228,12 @@ Postman and Open Collection request collections.
 - [USGS Earthquake Notifications, Feeds, and Web Services Catalog Reference Data API](https://apis.io/collections/u-s-geological-survey/open-u-s-geological-survey-reference-data-api/)
 - [USGS Earthquake Notifications, Feeds, and Web Services Catalog Time Series Data API](https://apis.io/collections/u-s-geological-survey/open-u-s-geological-survey-time-series-data-api/)
 
-#### Governance rules (3)
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [U.S. Geological Survey — jsonschema rules](https://apis.io/rules/u-s-geological-survey/u-s-geological-survey-jsonschema-spectral-rules/)
+- [U.S. Geological Survey API Rules](https://apis.io/rules/u-s-geological-survey/u-s-geological-survey-rules/)
 - [U.S. Geological Survey API Rules](https://apis.io/rules/u-s-geological-survey/u-s-geological-survey-spectral-rules/)
 - [U.S. Geological Survey — usgs rules](https://apis.io/rules/u-s-geological-survey/usgs-spectral-rules/)
 
@@ -237,27 +241,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [U S Geological Survey Authentication](https://apis.io/security/u-s-geological-survey/u-s-geological-survey-authentication/)
-- [U S Geological Survey Domain Security](https://apis.io/security/u-s-geological-survey/u-s-geological-survey-domain-security/)
-- [U S Geological Survey Vulnerability Disclosure](https://apis.io/security/u-s-geological-survey/u-s-geological-survey-vulnerability-disclosure/)
+- [U.S. Geological Survey Authentication](https://apis.io/security/u-s-geological-survey/u-s-geological-survey-authentication/)
+- [U.S. Geological Survey Domain Security](https://apis.io/security/u-s-geological-survey/u-s-geological-survey-domain-security/)
+- [U.S. Geological Survey Vulnerability Disclosure](https://apis.io/security/u-s-geological-survey/u-s-geological-survey-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [U S Geological Survey Plans Pricing](https://apis.io/plans/u-s-geological-survey/u-s-geological-survey-plans-pricing/)
+- [U.S. Geological Survey Plans Pricing](https://apis.io/plans/u-s-geological-survey/u-s-geological-survey-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [U S Geological Survey Rate Limits](https://apis.io/rate-limits/u-s-geological-survey/u-s-geological-survey-rate-limits/)
+- [U.S. Geological Survey Rate Limits](https://apis.io/rate-limits/u-s-geological-survey/u-s-geological-survey-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [U S Geological Survey Finops](https://apis.io/finops/u-s-geological-survey/u-s-geological-survey-finops/)
+- [U.S. Geological Survey Finops](https://apis.io/finops/u-s-geological-survey/u-s-geological-survey-finops/)
 
 ## Where to find this API
 
@@ -266,44 +270,52 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.usgs.gov/)
 - [Documentation](https://www.usgs.gov/products/web-tools/apis)
 - [Blog](https://www.usgs.gov/news/news-releases/all-news-releases)
+- [Security](https://www.usgs.gov/usgs-vulnerability-disclosure-policy)
 - [GitHub](https://github.com/usgs)
 
 ## API Evangelist rating
 
-**Kin Score 37.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 42.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 64.5 |
+| Contract quality | 76.3 |
 | Contract governance | 45.5 |
-| Operational transparency | 7.9 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 26.2** — agent-aware
+**Agent readiness 34.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Government & Public Sector
 
